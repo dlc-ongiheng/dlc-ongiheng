@@ -5,7 +5,7 @@
 
 ### 🚀 我目前正在做的事情
 - 🔭 正在研究 **[DeepSeek V4]** 以及 **DeepSeek Harness** 的深度开发与优化。
-- 🧠 正在探索 OpenAI (GPT-5.2) 和 Anthropic (Claude Opus 4.8) 的最新 API 接入。
+- 🧠 正在探索 OpenAI (GPT-6 Astra) 和 Anthropic (Claude Opus 5) 的最新 API 接入。
 - ⚡ 关注 AI 在数学领域的突破（例如千禧年难题），以及 AI 工具对科研范式的改变。
 
 ### 🛠️ 我的技术栈
